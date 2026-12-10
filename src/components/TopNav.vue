@@ -2,9 +2,9 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/store-logo.svg" alt="Best Buy Cloud Store logo">
       </a>
-      Admin Portal
+      Best Buy Employee Portal
     </div>
     <ul class="nav-links" :class="{ 'nav-links--open': isNavOpen }">
       <li><router-link to="/orders" @click="closeNav">Orders</router-link></li>
@@ -40,7 +40,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #333;
+  background-color: #001E73;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -55,8 +55,7 @@ nav {
 }
 
 nav img {
-  padding-right: 15px;
-  width: 100px;
+  width: 60px;
   height: auto;
   align-self: center;
 }
@@ -69,6 +68,9 @@ nav img {
 .logo {
   display: flex;
   align-items: center;
+  gap: 0.75rem;
+  font-size: 1.4rem;
+  font-weight: bold;
 }
 
 .hamburger {
@@ -117,7 +119,7 @@ nav img {
     top: 100%;
     left: 0;
     right: 0;
-    background-color: #333;
+    background-color: #001E73;
     padding: 1rem;
   }
 
